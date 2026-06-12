@@ -1,0 +1,6 @@
+/target
+**/*.rs.bk
+Cargo.lock
+input.txt
+*.zip
+.DS_Store
